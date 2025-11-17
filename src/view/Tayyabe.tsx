@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import { Heart, ChevronLeft, ChevronRight, Volume2, VolumeX } from "lucide-react";
 
 const RomanticBirthdayWebpage = () => {
